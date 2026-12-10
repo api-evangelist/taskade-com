@@ -66,7 +66,7 @@
 
 Taskade is an AI‑powered operating system that lets teams build apps, agents, and automated workflows in a collaborative workspace. It offers AI agents, customizable automations, project templates, and integrations with over 100 apps, targeting remote work, knowledge management, and productivity. The platform provides a low‑code environment for creating AI‑driven applications without extensive coding, supporting both individual and enterprise users.
 
-**Areas:** Collaboration · AI · Productivity · RemoteWork · LowCode
+**Areas:** Collaboration · Artificial Intelligence · Productivity · Remote Work · Low-Code
 
 ## Taskade on APIs.io
 
@@ -99,7 +99,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Taskade Agentic Access](https://apis.io/agentic-access/taskade-com/taskade-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
@@ -107,6 +107,7 @@ The data models the API reads and writes.
 - [Convo](https://apis.io/schemas/taskade-com/taskade-com-convo/)
 - [Date](https://apis.io/schemas/taskade-com/taskade-com-date/)
 - [Field](https://apis.io/schemas/taskade-com/taskade-com-field/)
+- [Media](https://apis.io/schemas/taskade-com/taskade-com-media/)
 - [Project](https://apis.io/schemas/taskade-com/taskade-com-project/)
 - [SpaceAgent](https://apis.io/schemas/taskade-com/taskade-com-space-agent/)
 
@@ -162,34 +163,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 72.5** — exemplar · rubric 0.27.0 · scored 2026-11-25
+**Kin Score 64.8** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 67.9 |
-| Contract quality | 65.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 44.7 |
-| Developer ergonomics | 61.2 |
-| Access clarity | 88.9 |
+| Discoverability | 85.7 |
+| Contract quality | 68.7 |
+| Contract governance | 35.6 |
+| Operational transparency | 40.5 |
+| Developer ergonomics | 56.5 |
+| Access clarity | 74.5 |
 
-**Agent readiness 59.0** — agent-ready (gated down from agent-native)
+**Agent readiness 51.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
-| Agent Skills | unknown |
+| Event Surface Described | verified |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -199,6 +200,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 41.8** — Horizontal (data, software, accessibility, platform)
 
